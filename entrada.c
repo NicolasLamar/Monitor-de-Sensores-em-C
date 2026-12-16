@@ -3,7 +3,6 @@
 #include <string.h>
 #include "entrada.h"
 
-/* Le uma linha inteira (sem o '\n'); o que exceder tam e descartado. @return 1 se leu, 0 em EOF */
 static int lerLinha(const char *msg, char *buf, size_t tam) {
     int c;
     char *nl;

@@ -1,6 +1,4 @@
 MONITOR DE SENSORES
-Programação II · Engenharia Electrónica · UNISOM · docente: dr. Daniel Gimo
-Grupo: ______  Membros: ______________________________________
 
 1. O QUE FAZ
 Programa em C que gere sensores de temperatura, recebe as leituras enviadas pelo microcontrolador,
@@ -41,15 +39,15 @@ Sequência típica: 1, 6, 7, 8, 11, 12.
 5. ORGANIZAÇÃO DO CÓDIGO (um módulo por responsabilidade)
 main.c            menu e fluxo (curto: só menu e chamadas)
 monitor.h/.c      junta tudo: lê leituras -> fila -> matriz -> alarmes
-sensor.h/.c       lista ligada de sensores, ordenada por id          (Aula 3)
-fila.h/.c         fila circular de leituras                          (Aula 4)
-pilha.h/.c        pilha de alarmes                                   (Aula 4)
-estatisticas.h/.c matriz sensor x hora; média, mínimo, máximo recursivo (Aulas 2 e 5)
-pesquisa.h/.c     pesquisa binária                                   (Aula 6)
-ordenacao.h/.c    ordenação por inserção (por média)                 (Aulas 6 e 7)
-ficheiros.h/.c    CSV, alarmes.log, relatorio.txt                    (Aula 8)
-entrada.h/.c      leitura validada do teclado                        (Aula 9)
-erros.h/.c        enum Erro e mensagens                              (Aula 9)
+sensor.h/.c       lista ligada de sensores, ordenada por id          
+fila.h/.c         fila circular de leituras                         
+pilha.h/.c        pilha de alarmes                                   
+estatisticas.h/.c matriz sensor x hora; média, mínimo, máximo recursivo 
+pesquisa.h/.c     pesquisa binária                                   
+ordenacao.h/.c    ordenação por inserção (por média)                
+ficheiros.h/.c    CSV, alarmes.log, relatorio.txt                   
+entrada.h/.c      leitura validada do teclado                       
+erros.h/.c        enum Erro e mensagens                             
 config.h          constantes (MAX_SENSORES, HORAS, limites de temperatura)
 testes.c          todos os assert, compila sem o menu
 
